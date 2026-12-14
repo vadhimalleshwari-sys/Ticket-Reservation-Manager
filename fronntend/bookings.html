@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Bookings | EventEase</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/main.js" defer></script>
+    <script src="js/bookings.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h2 class="logo">EventEase.</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="trips.html">Events</a>
+            <a href="bookings.html">My Bookings</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+
+    <main class="page">
+
+        <p class="small-title">YOUR RESERVATIONS</p>
+
+        <h1>My Bookings</h1>
+
+        <!-- Booking form -->
+        <div id="bookingSection">
+
+            <div id="selectedEvent"></div>
+
+            <form id="bookingForm" class="booking-form">
+
+                <h2>Your Details</h2>
+
+                <label>Full Name</label>
+                <input type="text" id="name" required>
+
+                <label>Phone Number</label>
+                <input type="tel" id="phone"
+                       pattern="[0-9]{10}"
+                       maxlength="10" required>
+
+                <label>Email</label>
+                <input type="email" id="email" required>
+
+                <hr>
+
+                <h2>Free Transportation</h2>
+
+                <label>
+                    <input type="checkbox" id="transport">
+                    I need free transportation
+                </label>
+
+                <div id="transportDetails" hidden>
+
+                    <label>Pickup Location</label>
+                    <input type="text" id="pickup">
+
+                    <label>Drop Location</label>
+                    <input type="text" id="drop">
+
+                </div>
+
+                <hr>
+
+                <h2>Payment</h2>
+
+                <p id="totalPrice"></p>
+
+                <p class="note">
+                    Demo only. No real payment is collected.
+                </p>
+
+                <button type="submit">Confirm Booking</button>
+
+            </form>
+
+            <div id="confirmation"></div>
+
+        </div>
+
+        <!-- Booking history -->
+        <section class="booking-history">
+
+            <h2>Booking History</h2>
+
+            <p class="description">
+                View and manage your reservations.
+            </p>
+
+            <div id="bookingList"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 EventEase</p>
+    </footer>
+
+</body>
+</html>

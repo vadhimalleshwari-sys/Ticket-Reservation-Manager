@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - EventEase</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>EventEase</h2>
+            <div>
+                <a href="index.html">Home</a>
+                <a href="trips.html">Events</a>
+                <a href="bookings.html">Bookings</a>
+                <a href="admin.html">Admin</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="admin-container">
+        <h1>Admin Dashboard</h1>
+        <p>Overview of event reservations and transportation.</p>
+
+        <section class="dashboard-cards">
+            <div class="dashboard-card">
+                <h3>Total Bookings</h3>
+                <p id="totalBookings">0</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Confirmed Bookings</h3>
+                <p id="confirmedBookings">0</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Cancelled Bookings</h3>
+                <p id="cancelledBookings">0</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Demo Revenue</h3>
+                <p id="totalRevenue">₹0</p>
+            </div>
+        </section>
+
+        <section class="admin-section">
+            <h2>Event-wise Report</h2>
+            <div id="eventReports"></div>
+        </section>
+
+        <section class="admin-section">
+            <h2>Transportation Requests</h2>
+            <div id="transportReports"></div>
+        </section>
+        <section class="admin-section">
+    <h2>Event Check-in Management</h2>
+
+    <div id="checkInReports"></div>
+</section>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="js/admin.js"></script>
+
+</body>
+</html>

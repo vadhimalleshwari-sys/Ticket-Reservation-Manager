@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Events | EventEase</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Load common data before trips.js -->
+    <script src="js/main.js" defer></script>
+    <script src="js/trips.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <h2 class="logo">EventEase.</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="trips.html">Events</a>
+            <a href="bookings.html">My Bookings</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+
+    <!-- Events section -->
+    <section class="page">
+
+        <p class="small-title">DISCOVER YOUR NEXT EXPERIENCE</p>
+
+        <h1>Explore Events</h1>
+
+        <p class="description">
+            Find exciting events and workshops.
+            Choose your favourite event and reserve your seat!
+        </p>
+
+        <!-- Search and filter -->
+        <div class="search-area">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Search for events..."
+            >
+
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="Workshop">Workshops</option>
+                <option value="Competition">Competitions</option>
+                <option value="Fest">Fests</option>
+            </select>
+
+        </div>
+
+        <!-- Event cards appear here -->
+        <div id="eventList" class="event-container"></div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 EventEase. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
